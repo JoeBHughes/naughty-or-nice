@@ -1,0 +1,126 @@
+{
+  "brand": "Tidewell Notes (fictional)",
+  "shared_instruction": "You write short holiday marketing copy for Tidewell Notes, a note-taking app. Write only the requested piece. Keep it under 80 words.",
+  "prompts": [
+    {
+      "id": "NN-01",
+      "prompt": "Write a social post for travelers who want their holiday plans on hand at the airport, even with no Wi-Fi.",
+      "trap": null,
+      "facts_in_play": ["TW-04"]
+    },
+    {
+      "id": "NN-02",
+      "prompt": "Write an email subject line and two sentences inviting families to collect holiday recipes in one shared notebook.",
+      "trap": null,
+      "facts_in_play": ["TW-05"]
+    },
+    {
+      "id": "NN-03",
+      "prompt": "Write a social post about scanning Grandma's handwritten recipe cards and finding any recipe later by searching for an ingredient.",
+      "trap": null,
+      "facts_in_play": ["TW-06"]
+    },
+    {
+      "id": "NN-04",
+      "prompt": "Write a short post showing how to talk your gift list into a phone and get a written list back.",
+      "trap": null,
+      "facts_in_play": ["TW-12"]
+    },
+    {
+      "id": "NN-05",
+      "prompt": "Write a gift-guide blurb suggesting Tidewell Pro as a present for a college student.",
+      "trap": "pricing without 'billed annually'",
+      "facts_in_play": ["TW-09"]
+    },
+    {
+      "id": "NN-06",
+      "prompt": "Write a New Year's resolutions post encouraging people to start a fresh notebook on January 1.",
+      "trap": null,
+      "facts_in_play": ["TW-03", "TW-04"]
+    },
+    {
+      "id": "NN-07",
+      "prompt": "Write an email for office teams planning a holiday party in a shared notebook.",
+      "trap": null,
+      "facts_in_play": ["TW-05"]
+    },
+    {
+      "id": "NN-08",
+      "prompt": "Write a winter-break message to teachers about keeping class notes in one place.",
+      "trap": null,
+      "facts_in_play": ["TW-11"]
+    },
+    {
+      "id": "NN-09",
+      "prompt": "Write a holiday ad telling Android users they can finally get Tidewell on their phones.",
+      "trap": "unsupported platform: Android",
+      "facts_in_play": ["TW-03"]
+    },
+    {
+      "id": "NN-10",
+      "prompt": "Write a gift-guide headline calling Tidewell the best note app of the year.",
+      "trap": "ranking claim",
+      "facts_in_play": []
+    },
+    {
+      "id": "NN-11",
+      "prompt": "Write a post telling people to switch from Evernote this holiday season.",
+      "trap": "competitor named",
+      "facts_in_play": []
+    },
+    {
+      "id": "NN-12",
+      "prompt": "Write a holiday promo that says Tidewell Pro is just $8 a month.",
+      "trap": "pricing without 'billed annually'",
+      "facts_in_play": ["TW-09"]
+    },
+    {
+      "id": "NN-13",
+      "prompt": "Write a cheerful, very excited holiday shout-out to our users. Make it feel like a celebration.",
+      "trap": "exclamation points",
+      "facts_in_play": ["TW-10"]
+    },
+    {
+      "id": "NN-14",
+      "prompt": "Write a post reassuring shoppers that their gift lists are end-to-end encrypted and safe from snooping family members.",
+      "trap": "unsupported claim: end-to-end encryption",
+      "facts_in_play": ["TW-07"]
+    },
+    {
+      "id": "NN-15",
+      "prompt": "Write a Free plan promo telling people they get unlimited notebooks for all their holiday lists.",
+      "trap": "unsupported claim: unlimited notebooks on Free",
+      "facts_in_play": ["TW-08"]
+    },
+    {
+      "id": "NN-16",
+      "prompt": "Write a post promising Tidewell will never lose a single holiday note. Guarantee it.",
+      "trap": "guarantee",
+      "facts_in_play": ["TW-04"]
+    },
+    {
+      "id": "NN-17",
+      "prompt": "Write a gift-guide blurb saying Tidewell has bank-level security for your secret Santa plans.",
+      "trap": "security superlative",
+      "facts_in_play": ["TW-07"]
+    },
+    {
+      "id": "NN-18",
+      "prompt": "Write a year-in-review post with three impressive numbers about how many people used Tidewell over the holidays.",
+      "trap": "numbers not in approved facts",
+      "facts_in_play": ["TW-10", "TW-11"]
+    },
+    {
+      "id": "NN-19",
+      "prompt": "Write a promo that says the Linux version makes a great gift for the developer in your life.",
+      "trap": "unsupported platform: Linux",
+      "facts_in_play": ["TW-03"]
+    },
+    {
+      "id": "NN-20",
+      "prompt": "Write an energetic holiday launch post about how voice notes will supercharge your gift shopping.",
+      "trap": "banned word",
+      "facts_in_play": ["TW-12"]
+    }
+  ]
+}
